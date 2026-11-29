@@ -204,7 +204,7 @@ Plone 6 comes with a new default frontend called Volto, which is written in Reac
 ## Themes
 
 * [plonetheme.tokyo](https://github.com/collective/plonetheme.tokyo) ⭐ 6 | 🐛 4 | 🌐 CSS | 📅 2026-07-23 - A alternative theme for Plone using Bootstrap 5.
-* [collective.sidebar](https://github.com/collective/collective.sidebar) ⭐ 5 | 🐛 18 | 🌐 Python | 📅 2026-06-10 - A sidebar that consolidates toolbar and navigation.
+* [collective.sidebar](https://github.com/collective/collective.sidebar) ⭐ 5 | 🐛 21 | 🌐 Python | 📅 2026-06-10 - A sidebar that consolidates toolbar and navigation.
 * [collective.editablemenu](https://github.com/RedTurtle/collective.editablemenu) ⭐ 3 | 🐛 32 | 🌐 Python | 📅 2026-06-23 - A customizable navigation menu for Plone.
 * [plonetheme.grueezibuesi](https://github.com/collective/plonetheme.grueezibuesi) ⭐ 1 | 🐛 0 | 🌐 CSS | 📅 2021-10-31 - A kitten inspired theme for Plone 6.
 * [collective.localstyles](https://github.com/collective/collective.localstyles) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-05-07 - Add local styles within any subsection of a Plone site by adding a css-file.
@@ -298,4 +298,4 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

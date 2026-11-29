@@ -2130,7 +2130,7 @@
             "language": "Python",
             "license": "GPL-2.0",
             "last_commit": "2026-06-10T02:07:25Z",
-            "open_issues": 18,
+            "open_issues": 21,
             "owner": "collective",
             "repo": "collective.sidebar",
             "stars": 5,
@@ -2671,7 +2671,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:05:34.365Z",
+    "last_updated": "2026-11-29T14:07:57.084Z",
     "original_repository_info": {
       "archived": false,
       "description": "Add-ons and resources for the CMS Plone",
